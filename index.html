@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Voxel Sandbox 3D</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cloudflare.com"></script>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <div id="hud">
+    <div id="crosshair">+</div>
+
+    <div id="top-left-hud">
+      <div id="chat-log"></div>
+      <div id="chat-controls">
+        <input id="username-input" type="text" value="Player" maxlength="14" placeholder="Name" />
+        <input id="chat-input" type="text" placeholder="Chat..." maxlength="60" />
+        <button id="chat-send" class="mc-btn mini">Send</button>
+      </div>
+    </div>
+
+    <div id="top-right-hud">
+      <button id="pov-btn" class="mc-btn mini">POV</button>
+      <button id="creative-btn" class="mc-btn mini">Items</button>
+      <button id="hug-btn" class="mc-btn mini">hug</button>
+      <button id="rampage-btn" class="mc-btn mini icon-btn" title="Dance">💃</button>
+      <div class="mini-input-wrap">
+        <label>Speed</label>
+        <input id="pet-speed-input" type="number" step="0.5" min="0.5" max="20" value="4" />
+      </div>
+      <div class="mini-input-wrap">
+        <label>Arm size</label>
+        <input id="arm-size-input" type="number" step="0.1" min="0.1" max="1" value="1" />
+      </div>
+    </div>
+
+    <div id="creative-menu" class="mc-panel hidden">
+      <div class="creative-header">
+        <span>Creative Menu</span>
+        <button id="close-creative" class="mc-btn mini">X</button>
+      </div>
+      <div id="creative-grid"></div>
+      <button id="clear-inv-btn" class="mc-btn mini">Clear Hotbar</button>
+    </div>
+
+    <div id="hotbar"></div>
+
+    <div id="mobile-controls">
+      <div id="joystick-zone">
+        <div id="joystick-base"><div id="joystick-stick"></div></div>
+      </div>
+      <div id="action-buttons">
+        <button id="btn-jump" class="touch-btn">▲</button>
+        <button id="btn-crouch" class="touch-btn">▼</button>
+        <button id="btn-break" class="touch-btn">Break</button>
+        <button id="btn-place" class="touch-btn">Place</button>
+        <button id="btn-use" class="touch-btn">Use</button>
+        <button id="btn-pet" class="touch-btn">"pet"</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
